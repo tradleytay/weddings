@@ -4,11 +4,11 @@ window.WEDDING = Object.freeze({
     secondName: "Charlene",
     names: "Albert & Charlene",
     dateLabel: "12 December 2026",
-    weddingDate: "2026-12-12T14:00:00+02:00",
+    weddingDate: "2026-12-12T12:30:00+02:00",
     timeZone: "Africa/Harare"
   },
   ceremony: {
-    time: "14:00",
+    time: "12:30",
     venue: "Old Apostolic Church",
     location: "Robinvale, Atlantis",
     mapQuery: "Old Apostolic Church, Robinvale, Atlantis"
