@@ -14,7 +14,7 @@ window.WEDDING = Object.freeze({
     mapQuery: "Old Apostolic Church, Robinvale, Atlantis"
   },
   reception: {
-    time: "15:30",
+    time: "14:30",
     venue: "Sundown Farm",
     location: "R304",
     mapQuery: "Sundown Farm, R304"
